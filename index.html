@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistema de Denúncias Anônimas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+    <nav class="menu">
+      <a href="#inicio" class="logo">Denúncia Segura</a>
+      <div class="links">
+        <a href="#categorias">Categorias</a>
+        <a href="#denunciar">Fazer denúncia</a>
+        <a href="#acompanhar">Acompanhar</a>
+      </div>
+    </nav>
+
+    <section id="inicio" class="hero">
+      <span class="tag">Protótipo acadêmico</span>
+      <h1>Sistema de denúncias anônimas</h1>
+      <p>
+        Registre uma denúncia sem identificação pessoal, informe a localização,
+        anexe evidências de forma simulada e acompanhe o andamento por protocolo.
+      </p>
+      <a href="#denunciar" class="botao principal">Registrar denúncia</a>
+    </section>
+  </header>
+
+  <main>
+    <section class="aviso">
+      <strong>Aviso importante:</strong>
+      Este site é um protótipo estático para atividade acadêmica. Ele não envia denúncias reais
+      para órgãos públicos e os dados ficam salvos apenas no navegador utilizado.
+    </section>
+
+    <section id="categorias" class="secao">
+      <div class="cabecalho-secao">
+        <span class="subtitulo">Exercício 1</span>
+        <h2>Categorias de denúncia</h2>
+        <p>Escolha uma categoria para preencher automaticamente o formulário.</p>
+      </div>
+
+      <div class="grid-categorias">
+        <article class="card-categoria">
+          <h3>Segurança e Violência</h3>
+          <button data-categoria="Violência contra a mulher">Violência contra a mulher</button>
+          <button data-categoria="Violência contra crianças">Violência contra crianças</button>
+          <button data-categoria="Violência contra idosos">Violência contra idosos</button>
+          <button data-categoria="Furto/Roubo">Furto/Roubo</button>
+          <button data-categoria="Drogas">Drogas</button>
+          <button data-categoria="Atividade suspeita">Atividade suspeita</button>
+        </article>
+
+        <article class="card-categoria">
+          <h3>Direitos e Conduta</h3>
+          <button data-categoria="Assédio moral/sexual">Assédio moral/sexual</button>
+          <button data-categoria="Bullying/Cyberbullying">Bullying/Cyberbullying</button>
+          <button data-categoria="Discriminação">Discriminação</button>
+          <button data-categoria="Direitos humanos">Direitos humanos</button>
+          <button data-categoria="Denúncia institucional">Denúncia institucional</button>
+        </article>
+
+        <article class="card-categoria">
+          <h3>Meio Ambiente e Bem-Estar</h3>
+          <button data-categoria="Maus-tratos a animais">Maus-tratos a animais</button>
+          <button data-categoria="Crimes ambientais">Crimes ambientais</button>
+          <button data-categoria="Perturbação do sossego">Perturbação do sossego</button>
+          <button data-categoria="Situações de risco">Situações de risco</button>
+        </article>
+
+        <article class="card-categoria">
+          <h3>Cidade e Serviços</h3>
+          <button data-categoria="Infraestrutura urbana">Infraestrutura urbana</button>
+          <button data-categoria="Serviços públicos">Serviços públicos</button>
+          <button data-categoria="Transporte e trânsito">Transporte e trânsito</button>
+          <button data-categoria="Irregularidades escolares">Irregularidades escolares</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="denunciar" class="secao formulario-area">
+      <div class="cabecalho-secao">
+        <span class="subtitulo">Exercícios 2, 3 e 4</span>
+        <h2>Registrar denúncia</h2>
+        <p>Preencha os dados essenciais. Não informe nome, CPF, telefone ou e-mail.</p>
+      </div>
+
+      <form id="formDenuncia" class="formulario">
+        <div class="campo">
+          <label for="categoria">Categoria da denúncia</label>
+          <select id="categoria" required>
+            <option value="">Selecione uma categoria</option>
+            <option>Violência contra a mulher</option>
+            <option>Violência contra crianças</option>
+            <option>Violência contra idosos</option>
+            <option>Furto/Roubo</option>
+            <option>Drogas</option>
+            <option>Atividade suspeita</option>
+            <option>Assédio moral/sexual</option>
+            <option>Bullying/Cyberbullying</option>
+            <option>Discriminação</option>
+            <option>Direitos humanos</option>
+            <option>Denúncia institucional</option>
+            <option>Maus-tratos a animais</option>
+            <option>Crimes ambientais</option>
+            <option>Perturbação do sossego</option>
+            <option>Situações de risco</option>
+            <option>Infraestrutura urbana</option>
+            <option>Serviços públicos</option>
+            <option>Transporte e trânsito</option>
+            <option>Irregularidades escolares</option>
+          </select>
+        </div>
+
+        <div class="linha">
+          <div class="campo">
+            <label for="bairro">Bairro</label>
+            <input type="text" id="bairro" placeholder="Ex.: Centro" required />
+          </div>
+
+          <div class="campo">
+            <label for="rua">Rua</label>
+            <input type="text" id="rua" placeholder="Ex.: Rua das Flores" required />
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="referencia">Ponto de referência</label>
+          <input type="text" id="referencia" placeholder="Ex.: Próximo à praça principal" required />
+        </div>
+
+        <div class="campo">
+          <label for="descricao">Descrição da denúncia</label>
+          <textarea id="descricao" rows="5" placeholder="Descreva o que aconteceu." required></textarea>
+        </div>
+
+        <div class="campo">
+          <label for="evidencias">Upload de evidência simulado</label>
+          <input type="file" id="evidencias" multiple accept="image/*,video/*,.pdf,.doc,.docx" />
+          <small>Neste protótipo, apenas o nome dos arquivos será registrado.</small>
+        </div>
+
+        <label class="confirmacao">
+          <input type="checkbox" id="confirmacao" required />
+          Confirmo que as informações foram preenchidas com responsabilidade.
+        </label>
+
+        <button type="submit" class="botao principal">Enviar denúncia</button>
+      </form>
+
+      <div id="resultadoProtocolo" class="resultado oculto"></div>
+    </section>
+
+    <section id="acompanhar" class="secao acompanhamento">
+      <div class="cabecalho-secao">
+        <span class="subtitulo">Exercício 5</span>
+        <h2>Acompanhamento de status</h2>
+        <p>Consulte o andamento usando o número de protocolo gerado no envio.</p>
+      </div>
+
+      <form id="formConsulta" class="consulta">
+        <input type="text" id="protocoloConsulta" placeholder="Ex.: DA-20260531-123456" required />
+        <button type="submit" class="botao">Consultar status</button>
+      </form>
+
+      <div id="resultadoStatus" class="resultado-status"></div>
+
+      <div class="status-info">
+        <h3>Possíveis status</h3>
+        <ol>
+          <li>Denúncia recebida</li>
+          <li>Em análise</li>
+          <li>Encaminhada</li>
+          <li>Concluída</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Projeto acadêmico — Sistema de Denúncias Anônimas</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
